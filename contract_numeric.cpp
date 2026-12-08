@@ -1,11 +1,10 @@
-// contract_numeric.cpp -- numeric C++ version of the ContractDiagram contraction algorithm
-// (same bitmask rules as the Mathematica package / contract_diagram.py).
+// contract_numeric.cpp -- numeric C++ version of the Contract Diagram contraction algorithm
 //
 //   mode 'r' : numeric recursion over all contraction paths (literal translation)
 //   mode 's' : paths reaching the same set S of contracted vertices are merged (exact)
 //
 // Precision: 'd' double, 'l' long double, 'q' __float128 (about 33 digits).
-// Convention (to be confirmed by the author): fn(x) = -f(x), fp(x) = 1 - f(x),
+// Convention: fn(x) = -f(x), fp(x) = 1 - f(x),
 // f(x) = 1/(exp(beta x)+1).  Result = (1/beta)^(#loops) * sum prod 1/(i w - eps)
 //
 // Build:  g++ -std=c++17 -O2 contract_numeric.cpp -lquadmath -o contract_numeric
