@@ -1,5 +1,5 @@
 // contract_numeric.cpp -- numeric C++ version of the Contract Diagram contraction algorithm
-//
+//   developed by: Mohamed Amine TAG
 //   mode 'r' : numeric recursion over all contraction paths (literal translation)
 //   mode 's' : paths reaching the same set S of contracted vertices are merged (exact)
 //
